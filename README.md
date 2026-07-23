@@ -15,7 +15,7 @@ I design, simulate, and validate RF and antenna systems — bridging rigorous el
 
 ### 🛰️ Featured Project
 
-**[antenna-pattern-visualizer](https://github.com/yeasminsultana/antenna-pattern-visualizer)** — Interactive simulation of dipole and phased array antenna radiation patterns, including beam steering and array factor visualization. Built from the same far-field measurement principles used in my dissertation research.
+**[antenna-pattern-visualizer](https://github.com/yeasmin34/antenna-pattern-visualizer)** — Interactive simulation of dipole and phased array antenna radiation patterns, including beam steering and array factor visualization. Built from the same far-field measurement principles used in my dissertation research.
 
 ### 🧰 Technical Toolkit
 
@@ -28,6 +28,10 @@ I design, simulate, and validate RF and antenna systems — bridging rigorous el
 - **R&D RF/Antenna Validation Engineer Intern** — Itron Inc.
   Improved antenna efficiency 13% → 36%, reduced noise floor by 20 dB
 - Peer-reviewed publication: *Progress In Electromagnetics Research M*, 2022
+
+### 📊 GitHub Activity
+
+![Yeasmin's GitHub stats](https://github-readme-stats.vercel.app/api?username=yeasmin34&show_icons=true&theme=default&hide_border=true)
 
 ### 📫 Let's connect
 
